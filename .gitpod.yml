@@ -1,0 +1,16 @@
+# Open this repo in Gitpod: https://gitpod.io/#<your-github-repo-url>
+image: gitpod/workspace-python-3.12
+
+tasks:
+  - name: setup
+    init: |
+      python -m pip install --upgrade pip
+      pip install -r requirements.txt
+      cp -n .env.example .env || true
+    command: |
+      echo "amap-parking-guide ready. Fill AMAP_API_KEY in .env"
+      ls -la
+
+vscode:
+  extensions:
+    - ms-python.python

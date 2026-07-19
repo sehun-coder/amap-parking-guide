@@ -1,0 +1,34 @@
+{
+  "name": "amap-parking-guide",
+  "display_name": "短途自驾停车助手 Short Trip Parking Guide",
+  "version": "1.6.0",
+  "description": "输入商场/医院/景区/商务楼宇等目的地，依托高德官方坐标、收费、车位客观数据，结合小红书与通义千问网友实地停车经验，独立卡片输出 Top3 停车场。统一固定权重评分，专项加分仅匹配用户停车意图时生效。",
+  "descriptionZh": "输入商场/医院/景区/商务楼宇等目的地，依托高德官方坐标、收费、车位客观数据，结合小红书与通义千问网友实地停车经验，独立卡片输出 Top3 停车场。",
+  "license": "MIT",
+  "requires": {
+    "env": [
+      "AMAP_API_KEY"
+    ],
+    "primaryEnv": "AMAP_API_KEY"
+  },
+  "category": "life",
+  "tags": [
+    "parking",
+    "short-trip",
+    "amap",
+    "自驾停车",
+    "高德地图",
+    "新能源充电",
+    "新手开车"
+  ],
+  "examples": [
+    {
+      "input": "带老人去新华医院门诊，停车怎么安排",
+      "description": "就医+老人场景，意图抽取后检索车场并融合小红书/通义经验"
+    },
+    {
+      "input": "开电车去合生汇吃饭，新手，想便宜点",
+      "description": "逛街+新能源+新手+低价，专项加分与标签筛选"
+    }
+  ]
+}
