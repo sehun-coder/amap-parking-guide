@@ -25,3 +25,7 @@ python3 scripts/xhs_parking_search.py \
 ```
 
 依赖：Chrome + `DrissionPage`；融合需 DashScope / 百炼 API Key。
+
+## Repository
+
+https://github.com/sehun-coder/amap-parking-guide

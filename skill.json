@@ -30,5 +30,8 @@
       "input": "开电车去合生汇吃饭，新手，想便宜点",
       "description": "逛街+新能源+新手+低价，专项加分与标签筛选"
     }
-  ]
+  ],
+  "repository": "https://github.com/sehun-coder/amap-parking-guide",
+  "homepage": "https://github.com/sehun-coder/amap-parking-guide#readme",
+  "author": "sehun-coder"
 }
